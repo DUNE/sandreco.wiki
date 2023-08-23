@@ -1,4 +1,4 @@
-The [edep-sim](https://github.com/ClarkMcGrew/edep-sim/blob/master/README.md) output format is summarized [here](uploads/9a5d48ec15fb723145d08ec485a62149/Edep-sim_output.pdf). The units used by edep-sim are mm for space position, ns for time and MeV for enegy.
+The [edep-sim](https://github.com/ClarkMcGrew/edep-sim/blob/master/README.md) output format is summarized [here](https://indico.cern.ch/event/687511/contributions/2822503/attachments/1574001/2484800/Edep-sim_output.pdf). The units used by edep-sim are mm for space position, ns for time and MeV for enegy.
 
 ***STT***
 ------------------------------------------------
