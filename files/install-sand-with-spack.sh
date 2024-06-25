@@ -36,18 +36,3 @@ curl -o ${SANDREPO}/packages/sandreco/package.py https://raw.githubusercontent.c
 
 # install sandreco
 spack install sandreco
-
-SANDENV="${SPACK_ROOT}/var/spack/environments/sand"
-mkdir -p ${SANDENV}
-spack env create -d ${SANDENV} 
-spacktivate ${SANDENV}
-spack add sandreco
-spack install
-
-spack develop sandreco@01_00_00
-spack concretize -f
-spack install
-
-# change code
-
-spack install
